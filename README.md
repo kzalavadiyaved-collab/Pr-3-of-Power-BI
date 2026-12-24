@@ -40,7 +40,7 @@ An interactive three-page Power BI report that analyses deposits against targets
 
 <img width="1160" height="654" alt="image" src="https://github.com/user-attachments/assets/478eed76-04fb-47f1-910b-47b6c896ec2c" />
 
-[![Play Video](https://img.shields.io/badge/▶%20Play-Video-success?style=for-the-badge)](https://drive.google.com/file/d/1Ll20xGPpQ72SVOb-ehCRyiAsJEVnF0y/view?usp=sharing)
+[![Play Video](https://img.shields.io/badge/▶%20Play-Video-success?style=for-the-badge)](https://drive.google.com/file/d/1JitUey6MUSRBl64Cd_PizuOuzjRJ_hKH/view?usp=sharing)
 
 
 **Filters on every page:** Financial Year, Quarter, Region, Zone, City, Product and a *Clear all slicers* button. Page 1 also has a Month slicer.
